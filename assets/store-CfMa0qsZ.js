@@ -1,0 +1,1 @@
+import{t as e}from"./index-BvtG_480.js";function t(e){return e}var n=t(({app:t})=>{t.use(e)});export{n as default};
